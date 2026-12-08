@@ -1,0 +1,9 @@
+# /Defence Dental Implant & Maxillofacial Surgery Clinic (24 Hours Dental Emergency)/
+
+Canonical Origin: https://haseeb-demo.github.io/defence-dental-implant-maxillofacial-surgery-clinic-24-hours-dental-emergency
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/defence-dental-implant-maxillofacial-surgery-clinic-24-hours-dental-emergency/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/defence-dental-implant-maxillofacial-surgery-clinic-24-hours-dental-emergency/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/defence-dental-implant-maxillofacial-surgery-clinic-24-hours-dental-emergency/robots.txt): Crawler rules and permissions.
